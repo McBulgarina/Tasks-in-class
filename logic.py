@@ -9,6 +9,7 @@ import os
 root = tk.Tk()
 root.withdraw()
 
+##Editing the link below (the uncommented one will change what gets opened. Uncommenting the top link and comenting the lower one will set the path to a preset youtube video)
 ##LINK = "https://www.youtube.com/watch?v=LKvQJbd2Fog"
 LINK = "https://www.youtube.com"
 current_window = None
